@@ -66,7 +66,7 @@ export const servicesData = [
     modalTitle: "Eyelash Extensions Price List",
     lashSetsThumb: "/images/lash-thumb.png",
     lashSets: [
-      { name: "Natural Lash (Single Lash)", duration: "2 h", price: "375K", refill: "250K" },
+      { name: "Natural Lash (Single Lash)", duration: "2 h", price: "385K", refill: "250K" },
       { name: "Soft Volume Set (2D/3D)", duration: "2 h", price: "450K", refill: "350K" },
       { name: "Russian Volume", duration: "2 h", price: "550K", refill: "450K" }
     ],
