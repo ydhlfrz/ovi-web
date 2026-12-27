@@ -126,7 +126,10 @@ export const galleryImages = [
   { id: 19, src: "/images/gallery-19.jpeg", title: "" },
   { id: 20, src: "/images/gallery-20.jpeg", title: "" },
   { id: 21, src: "/images/gallery-21.jpeg", title: "" },
-  { id: 22, src: "/images/gallery-22.jpeg", title: "" }
+  { id: 22, src: "/images/gallery-22.jpeg", title: "" },
+  { id: 23, src: "/images/gallery-23.jpeg", title: "" }
+
+
 ];
 
 export const translations = {
