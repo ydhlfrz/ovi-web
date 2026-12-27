@@ -71,7 +71,7 @@ export const servicesData = [
       { name: "Russian Volume", duration: "2 h", price: "550K", refill: "450K" }
     ],
     addOns: [
-      { name: "Whispy Style", price: "50K" },
+      { name: "Whispy Style", price: "60K" },
       { name: "Anime Lash Style", price: "75K" },
       { name: "Cat Eye", price: "50K" },
       { name: "Remove Extensions from Ovi", price: "75K" },
