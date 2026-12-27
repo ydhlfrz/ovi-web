@@ -15,7 +15,7 @@ export const servicesData = [
     removalThumb: "/images/removal-service.jpg",
 
     manicureServices: [
-      { name: "Russian Manicure + Gel", desc: "E-File Technique + Gel Polish", duration: "60 min", price: "250K" },
+      { name: "Russian Manicure + Gel", desc: "E-File Technique + Gel Polish", duration: "60 min", price: "260K" },
       { name: "BIAB with Russian Manicure", desc: "E-File Technique + Strengthener Overlay + Colour and Nourishing Oil", duration: "120 min", price: "365K" },
       { name: "Express Manicure Only", desc: "Cleaning, Shaping, Cuticle Care, Buffing, Shining and Nourishing Oil", duration: "45 min", price: "175K" },
       { name: "Gel X Extensions", desc: "E-File Technique, Extension with Soft Gel Tips, Colour and Nourishing Oil", duration: "120 min", price: "350K" },
