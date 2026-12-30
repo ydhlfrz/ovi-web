@@ -24,7 +24,7 @@ function Home({ t }) {
               <motion.a 
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
-                href="https://wa.me/6285238652587?text=Halo%20OVI%20Salon,%20saya%20ingin%20reservasi" 
+                href="https://wa.me/62895428778813?text=Halo%20OVI%20Salon,%20saya%20ingin%20reservasi" 
                 target="_blank" 
                 rel="noreferrer" 
                 className="btn-custom fs-5 py-3 px-4 px-md-5 shadow me-3 d-inline-flex align-items-center gap-2 mb-3 mb-md-0"
@@ -168,8 +168,8 @@ function Home({ t }) {
                 </div>
                 <div className="col-md-6">
                   <h6 className="fw-bold mb-2 d-flex align-items-center gap-1"><Phone size={18} className="text-primary" /> {t.contact_admin}</h6>
-                  <p className="small text-muted mb-2">+62 852-3865-2587</p>
-                  <a href="https://wa.me/6285238652587?text=Halo%20OVI%20Salon,%20saya%20ingin%20reservasi" target="_blank" rel="noreferrer" className="small text-success text-decoration-none fw-bold d-inline-flex align-items-center gap-1">
+                  <p className="small text-muted mb-2">+62 895-4287-78813</p>
+                  <a href="https://wa.me/62895428778813?text=Halo%20OVI%20Salon,%20saya%20ingin%20reservasi" target="_blank" rel="noreferrer" className="small text-success text-decoration-none fw-bold d-inline-flex align-items-center gap-1">
                     <MessageCircle size={16} /> {t.chat_wa} &rarr;
                   </a>
                 </div>
@@ -187,7 +187,7 @@ function Home({ t }) {
                     <a href="https://web.facebook.com/novytasamantha" target="_blank" rel="noreferrer" className="social-link" title="Facebook @ovi.eyelash">
                       <i className="bi bi-facebook" style={{ color: '#1877F2' }}></i>
                     </a>
-                    <a href="https://wa.me/6285238652587" target="_blank" rel="noreferrer" className="social-link" title="WhatsApp Admin">
+                    <a href="https://wa.me/62895428778813" target="_blank" rel="noreferrer" className="social-link" title="WhatsApp Admin">
                       <i className="bi bi-whatsapp" style={{ color: '#25D366' }}></i>
                     </a>
                   </div>

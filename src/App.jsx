@@ -56,7 +56,7 @@ function App() {
                 <span className="text-muted">|</span>
                 <span className={`px-2 py-1 rounded ${lang === 'id' ? 'bg-danger text-white' : 'text-muted'}`} onClick={() => setLang('id')} style={{ cursor: 'pointer' }}>ID</span>
               </div>
-              <a href="https://wa.me/6285238652587?text=Halo%20OVI%20Salon,%20saya%20ingin%20reservasi" target="_blank" rel="noreferrer" className="btn btn-custom btn-sm d-none d-lg-inline-flex gap-1">
+              <a href="https://wa.me/62895428778813?text=Halo%20OVI%20Salon,%20saya%20ingin%20reservasi" target="_blank" rel="noreferrer" className="btn btn-custom btn-sm d-none d-lg-inline-flex gap-1">
                 <MessageCircle size={16} /> {t.btn_book_wa}
               </a>
             </div>

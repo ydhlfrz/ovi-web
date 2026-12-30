@@ -9,7 +9,7 @@ function ServicesPage({ t }) {
 
   const getWhatsAppLink = (categoryName) => {
     const textMessage = `Halo OVI Salon, saya ingin reservasi untuk layanan ${categoryName}`;
-    return `https://wa.me/6285238652587?text=${encodeURIComponent(textMessage)}`;
+    return `https://wa.me/62895428778813?text=${encodeURIComponent(textMessage)}`;
   };
 
   const handleImgError = (e, fallback) => {
